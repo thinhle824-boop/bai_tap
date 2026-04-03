@@ -1,0 +1,17 @@
+# 1. Loại bỏ các file cache của Python (Cái bạn đang cần)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 2. Loại bỏ file dữ liệu cục bộ (Để không ghi đè dữ liệu của người khác)
+data.txt
+
+# 3. Loại bỏ các thư mục môi trường ảo (Nếu bạn có dùng venv)
+venv/
+env/
+.venv/
+
+# 4. Loại bỏ các file cấu hình của trình soạn thảo (VS Code, PyCharm)
+.vscode/
+.idea/
+*.swp
